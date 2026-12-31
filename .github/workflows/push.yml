@@ -115,6 +115,10 @@ jobs:
 
 # Optional: Enable the following job to deploy the conversion report
 # to your repo's GH Pages site.
+#
+# NOTE: You must change the publishing source to GitHub Actions:
+# https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site#publishing-with-a-custom-github-actions-workflow
+
   # deploy-reports-to-gh-pages:
   #   needs: assert-clean-tree
   #   concurrency:
